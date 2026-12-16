@@ -18,3 +18,4 @@ import Renyi.DerivativeDescent
 import Renyi.QuadraticDifferential
 import Renyi.SlowVariation
 import Renyi.OuterFactorBound
+import Renyi.InvariantMap
