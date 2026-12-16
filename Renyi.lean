@@ -8,3 +8,4 @@ import Renyi.Spectrum
 import Renyi.AnalyticCollision
 import Renyi.LimitRigidity
 import Renyi.ShiftCollision
+import Renyi.Escape
