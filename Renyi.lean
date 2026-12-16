@@ -20,3 +20,4 @@ import Renyi.SlowVariation
 import Renyi.OuterFactorBound
 import Renyi.InvariantMap
 import Renyi.InvariantLimit
+import Renyi.CompactOuterBound
