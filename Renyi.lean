@@ -7,3 +7,4 @@ import Renyi.Reverse
 import Renyi.Spectrum
 import Renyi.AnalyticCollision
 import Renyi.LimitRigidity
+import Renyi.ShiftCollision
