@@ -7,7 +7,7 @@ namespace Renyi
 set_option autoImplicit false
 
 /-! The quantitative F5 implication. Normality of the outer factors is
-represented by an explicit equicontinuity hypothesis, not an axiom. -/
+represented by an explicit equicontinuity hypothesis, rather than an unproved assertion. -/
 
 def LocallyEquicontinuousFamily (A : ℕ → ℂ → ℂ) : Prop :=
   ∀ R ε : ℝ, 0 < ε → ∃ δ : ℝ, 0 < δ ∧
