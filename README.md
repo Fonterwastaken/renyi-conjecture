@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R112
+# Rényi periodic composition research — R114
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Some analytic foundations are kernel-verified; global classification arguments are not fully formalized or independently reviewed. No external submission.
 
@@ -27,9 +27,12 @@
 - [R87–R90](research/R87-R90.md): algebraic derivative quotient and logarithmic residue; class B tract growth and periodic-outer classification.
 - [R91–R93](research/R91-R93.md): elimination of the logarithmic residue, periodic derivative quotient rigidity, and the exact differential reformulation of AS.
 - [R94–R97](research/R94-R97.md): finite-dimensional logarithmic derivative orbit classification and quantitative slow-variation formalization.
+- [R113–R114](research/R113-R114.md): first-passage growth envelope, removing power-scale limit assumptions.
+- [P0–P3 release gate R114](research/REVIEW-R114.md): general proof still blocked at P0.
+- `Renyi/CrossingOmission.lean`: candidate discrete crossing and two-value omission lemmas.
 - [R110–R112](research/R110-R112.md): zero-set-free regular fiber omission and a transcendental-difference growth comparison.
 - [Review checkpoint R112](research/REVIEW-R112.md): release gate.
-- `Renyi/RegularOmission.lean`: candidate regular orbit omission and separation, CI pending.
+- `Renyi/RegularOmission.lean`: regular orbit omission and separation, verified in run 46.
 - [R107–R109](research/R107-R109.md): obstruction to the derivative mismatch strategy and full candidate classification of polynomial first differences via two omitted values.
 - [Review checkpoint R109](research/REVIEW-R109.md): proof and release gate.
 - `Renyi/ShiftFiberOmission.lean`: exact small-increment and omission implications (verified in run 45).
@@ -73,3 +76,5 @@
 Primary reference: https://www.math.purdue.edu/~eremenko/dvi/periodic.pdf
 
 Verified run 42: https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49885635475 — all 85 existing declarations passed. [Run 45](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49891114096) passed 90 declarations, including CollisionPower and ShiftFiberOmission. RegularOmission awaits CI.
+
+[Run 46](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49892889089) passed 94 distinct declarations, including RegularOmission. CrossingOmission requires CI.

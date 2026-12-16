@@ -25,3 +25,4 @@ import Renyi.OuterMaximum
 import Renyi.CollisionPower
 import Renyi.ShiftFiberOmission
 import Renyi.RegularOmission
+import Renyi.CrossingOmission
