@@ -91,7 +91,7 @@ theorem affine_descent_nonperiodic_translation
     let c : ℂ := b / (1 - a)
     have hfix : a * c + b = c := by
       dsimp [c]
-      field_simp [sub_ne_zero.mpr hne.symm] <;> ring
+      field_simp [sub_ne_zero.mpr (show (1 : ℂ) ≠ a from fun he => hne he.symm)] <;> ring
     have hcent : ∀ z, g (z + T) - c = a * (g z - c) := by
       intro z
       rw [hstep z]

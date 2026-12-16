@@ -144,7 +144,7 @@ theorem normalized_shift_limit_affine_symmetry_trivial
       ring
     have hne : C - B ≠ 0 := by
       rw [hd]
-      exact mul_ne_zero (sub_ne_zero.mpr h1.symm) (sub_ne_zero.mpr hsn)
+      exact mul_ne_zero (sub_ne_zero.mpr (fun he => h1 he.symm)) (sub_ne_zero.mpr hsn)
     exact hnp (C - B) hne hper
 
 #print axioms limit_fiber_refines
