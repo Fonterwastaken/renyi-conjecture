@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R62
+# Rényi periodic composition research — R67
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Lean verifies elementary implications only if CI succeeds; analytic notes are not kernel-verified or independently reviewed. No external submission.
 
@@ -18,7 +18,11 @@
 - `Renyi/LimitRigidity.lean`: chain-rule and affine-symmetry implications (verified in run 19).
 - [R54–R58](research/R54-R58.md): one sparse difference, growth transfer, high-degree ramification obstruction, dual tail rigidity and the algebraic-shift endpoint.
 - [R59–R62](research/R59-R62.md): automatic normalization type, quantitative ramification amplification and a regular-orbit escape formalization attempt.
-- `Renyi/Escape.lean`: compact avoidance and regular-orbit injectivity (CI pending; full uniform escape is not yet formalized).
+- [R63–R67](research/R63-R67.md): algebraic-number span obstruction, rotational-polynomial plus finite Fourier exclusion, exact quadratic equation and compact-uniform escape.
+- [Review checkpoint R67](research/REVIEW-R67.md): exact release gate and dependency status.
+- `Renyi/Escape.lean`: regular-orbit compact avoidance (verified in run 21).
+- `Renyi/UniformEscape.lean`: full compact-uniform escape candidate; new CI pending.
+- `Renyi/AlgebraicShift.lean`: exact quadratic shift identities; new CI pending.
 - [Proof blueprint and release gate](research/PROOF-BLUEPRINT-R58.md): consolidated restricted proof and exact open global step; not a full proof.
 - `Renyi/ShiftCollision.lean`: four additional actual analytic collision consequences (run 20 passed).
 - `Renyi/Spectrum.lean`: two elementary arithmetic lemmas with explicit tail-stability hypotheses (verified in run 15).
@@ -27,6 +31,6 @@
 - `Renyi/Ramification.lean`: elementary divisibility and scalar-period lemmas; no analytic proof asserted.
 - `Renyi/Tail.lean`: abstract tail-membership and descent implications; analytic dependencies are not formalized.
 - `Renyi/Basic.lean`, `Renyi/Descent.lean`, `Renyi/Orbit.lean`: elementary lemmas and target definition.
-- CI: Lean/Mathlib v4.19.0. [Run 5](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49739803936) compiled all 15 earlier elementary theorems and passed their axiom audit after the Lake manifest bootstrap fix. [Run 6](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49741563610) also compiled the tail module and passed the axiom audit. [Run 12](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49746103193) successfully compiled all existing elementary modules including Ramification and audited their dependencies. [Run 14](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49748591663) passed for all 29 existing elementary theorems, including Reverse. [Run 15](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49751535579) passed for all 31 earlier theorems, including Spectrum. [Run 19](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49758632726) passed for 37 distinct theorems including AnalyticCollision and LimitRigidity, with standard axiom dependencies. [Run 20](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49775082752) passed, including ShiftCollision. Global analytic results R01–R62 are not kernel-certified; Escape is awaiting CI.
+- CI: Lean/Mathlib v4.19.0. [Run 5](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49739803936) compiled all 15 earlier elementary theorems and passed their axiom audit after the Lake manifest bootstrap fix. [Run 6](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49741563610) also compiled the tail module and passed the axiom audit. [Run 12](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49746103193) successfully compiled all existing elementary modules including Ramification and audited their dependencies. [Run 14](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49748591663) passed for all 29 existing elementary theorems, including Reverse. [Run 15](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49751535579) passed for all 31 earlier theorems, including Spectrum. [Run 19](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49758632726) passed for 37 distinct theorems including AnalyticCollision and LimitRigidity, with standard axiom dependencies. [Run 20](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49775082752) passed, including ShiftCollision. [Run 21](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49783213989) passed 44 distinct declarations including regular-orbit escape. General global analytic results are not kernel-certified; UniformEscape and AlgebraicShift await their own CI.
 
 Primary reference: https://www.math.purdue.edu/~eremenko/dvi/periodic.pdf

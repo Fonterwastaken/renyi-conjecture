@@ -9,3 +9,5 @@ import Renyi.AnalyticCollision
 import Renyi.LimitRigidity
 import Renyi.ShiftCollision
 import Renyi.Escape
+import Renyi.UniformEscape
+import Renyi.AlgebraicShift
