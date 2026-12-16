@@ -36,3 +36,6 @@ Known partial literature includes Bado, Descending periods in compositions of en
 - [ ] Priority search and independent external review.
 
 Current verdict: suitable as a transparent partial-results dossier for technical feedback, NOT ready for announcement of the full conjecture or a claim of a verified breakthrough. No automatic external submission. Priorities not established.
+
+## R46 dependency simplification
+The revised R46 proof uses a regular value avoiding the removable end limits, a continuous curve on the cylinder, one barrier circle per nonconstant end, compact-annulus discreteness, and the analytic collision lemma. It does not depend on R02 or R21–R22. Check Laurent coefficient estimates and the precise Kjellberg hypothesis. R47–R48 still use escape.
