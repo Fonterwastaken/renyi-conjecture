@@ -7,10 +7,10 @@
 | Original nonconstant entire target | Defined in Renyi/Basic.lean; Eremenko 2025 checked |
 | Regular collisions | Kernel verified in run 19 |
 | Regular orbit escape | Kernel verified in run 21, 44 distinct declarations total |
-| Compact-uniform escape | Human-readable proof; new UniformEscape.lean submitted to CI, status not yet established |
+| Compact-uniform escape | Run 22 accepted the full positive-tail theorem and its two analytic prerequisites with standard axioms; negative direction failed due to missing import, now fixed, complete CI pending |
 | Normalized factor compactness, exact Rouché transfer, slow variation | Human-readable arguments R02/R03; Eremenko–Rubel dependency; not kernel-certified |
 | Tail common-factor stability | Human-readable R27/R57; no complete formalization of analytic equivalence relations |
-| Algebraic shift in each listed alternative | Human-readable R58; explicit quadratic identity in AlgebraicShift.lean, CI pending |
+| Algebraic shift in each listed alternative | Human-readable R58; both explicit quadratic identities accepted with standard axioms in run 22; full CI pending |
 | General AS or counterexample | OPEN; no proof |
 | Primitive transcendental / both-essential ends | OPEN; R64/R68 exclude specified polynomial-Fourier subclasses; R69 excludes C* normalization for finite-lower-order nonperiodic g |
 | Complete general manuscript and Lean theorem | Not available |
