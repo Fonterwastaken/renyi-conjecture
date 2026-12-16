@@ -23,9 +23,9 @@ theorem colliding_factor_derivatives_same_power
     intro he
     apply entire_not_locally_constant f (a z) hf hnf
     filter_upwards [he] with u hu
-    exact sub_eq_zero.mp hu
+    exact fun hne => hne (sub_eq_zero.mp hu)
   obtain ⟨m,Q,hQ,hQ0,hfac⟩ :=
-    (exists_eventuallyEq_pow_smul_nonzero_iff hF).2 hnot
+    (hF.exists_eventuallyEq_pow_smul_nonzero_iff).2 hnot
   have hm : 0 < m := by
     by_contra hn
     have hm0 : m = 0 := by omega
@@ -38,14 +38,15 @@ theorem colliding_factor_derivatives_same_power
   have hbt : Tendsto b (𝓝[≠] z) (𝓝 (a z)) := by
     rw [h0]
     exact (hb z).continuousAt.mono_left nhdsWithin_le_nhds
+  have hQt : Tendsto Q (𝓝 (a z)) (𝓝 (Q (a z))) := hQ.continuousAt
   have hlimA : Tendsto (fun x => (slope a z x)^m * Q (a x))
       (𝓝[≠] z) (𝓝 ((deriv a z)^m * Q (a z))) :=
     ((hasDerivAt_iff_tendsto_slope.mp (ha z).hasDerivAt).pow m).mul
-      (hQ.continuousAt.comp hat)
+      (hQt.comp hat)
   have hlimB : Tendsto (fun x => (slope b z x)^m * Q (b x))
       (𝓝[≠] z) (𝓝 ((deriv b z)^m * Q (a z))) :=
     ((hasDerivAt_iff_tendsto_slope.mp (hb z).hasDerivAt).pow m).mul
-      (hQ.continuousAt.comp hbt)
+      (hQt.comp hbt)
   have hne : ∀ᶠ x in 𝓝[≠] z, x ≠ z := by
     exact self_mem_nhdsWithin
   have heq : (fun x => (slope a z x)^m * Q (a x)) =ᶠ[𝓝[≠] z]
