@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R101
+# Rényi periodic composition research — R102
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Some analytic foundations are kernel-verified; global classification arguments are not fully formalized or independently reviewed. No external submission.
 
@@ -27,6 +27,9 @@
 - [R87–R90](research/R87-R90.md): algebraic derivative quotient and logarithmic residue; class B tract growth and periodic-outer classification.
 - [R91–R93](research/R91-R93.md): elimination of the logarithmic residue, periodic derivative quotient rigidity, and the exact differential reformulation of AS.
 - [R94–R97](research/R94-R97.md): finite-dimensional logarithmic derivative orbit classification and quantitative slow-variation formalization.
+- [R102](research/R102.md): global outer-factor bounds via maximum modulus and an explicit omitted-value hypothesis.
+- [Review checkpoint R102](research/REVIEW-R102.md): proof and release gate.
+- `Renyi/OuterMaximum.lean`: candidate maximum-principle bridge for F3.
 - [R101](research/R101.md): compact outer-factor bound and a direct polynomial-inner proof using local symmetries.
 - `Renyi/CompactOuterBound.lean`: candidate compact bound and approximate period transfer, CI pending.
 - [R100](research/R100.md): formal limit-injectivity and finite-order descent reversal (CI pending).

@@ -21,3 +21,4 @@ import Renyi.OuterFactorBound
 import Renyi.InvariantMap
 import Renyi.InvariantLimit
 import Renyi.CompactOuterBound
+import Renyi.OuterMaximum
