@@ -25,7 +25,8 @@ theorem invariant_linear_family_limit_injective
     intro n z w he
     have hh : z + c n * D z = w + c n * D w := by
       have hh' : (z + c n * D z) / c n = (w + c n * D w) / c n := he
-      exact (div_right_inj' (hc n)).mp hh'
+      have hmul := congrArg (fun u : ℂ => u * c n) hh'
+      simpa only [div_mul_cancel₀ _ (hc n)] using hmul
     calc
       f z = f (z + c n * D z) := (h n z).symm
       _ = f (w + c n * D w) := congrArg f hh
@@ -51,7 +52,8 @@ theorem invariant_linear_family_limit_injective
     hA hfib hconv z w he).exists
   have hh : z + c n * D z = w + c n * D w := by
     have hh' : (z + c n * D z) / c n = (w + c n * D w) / c n := hn
-    exact (div_right_inj' (hc n)).mp hh'
+    have hmul := congrArg (fun u : ℂ => u * c n) hh'
+    simpa only [div_mul_cancel₀ _ (hc n)] using hmul
   rw [he] at hh
   exact add_right_cancel hh
 
