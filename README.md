@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R90
+# Rényi periodic composition research — R93
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Some analytic foundations are kernel-verified; global classification arguments are not fully formalized or independently reviewed. No external submission.
 
@@ -25,7 +25,8 @@
 - [R81–R82](research/R81-R82.md): conditional affine-descent classification using verified orbit escape.
 - [R83–R86](research/R83-R86.md): rational derivative-shift quotients, finite critical points at low lower hyperorder, rational-in-value derivative descent.
 - [R87–R90](research/R87-R90.md): algebraic derivative quotient and logarithmic residue; class B tract growth and periodic-outer classification.
-- [Review checkpoint R90](research/REVIEW-R90.md): exact release gate and dependency status.
+- [R91–R93](research/R91-R93.md): elimination of the logarithmic residue, periodic derivative quotient rigidity, and the exact differential reformulation of AS.
+- [Review checkpoint R93](research/REVIEW-R93.md): exact release gate and dependency status.
 - `Renyi/QuadraticDifferential.lean`: candidate direct differential-to-algebraic shift criterion (CI pending).
 - `Renyi/DerivativeDescent.lean`: integration of scalar derivative step and classification (verified in run 30).
 - `Renyi/AffineDescent.lean`: affine descent classification and outer-period transfer (verified in run 29).
