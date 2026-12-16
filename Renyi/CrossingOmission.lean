@@ -32,7 +32,7 @@ theorem crossing_forces_large_increment
   by_contra hn
   push_neg at hn
   have hb := norm_increment_sum_bound b a N L
-    (fun i hi => le_of_not_gt (hn i hi))
+    (fun i hi => hn i hi)
   exact (not_lt_of_ge hb) hcross
 
 theorem two_regular_shift_values_omitted
