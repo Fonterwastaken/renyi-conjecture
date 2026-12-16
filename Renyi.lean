@@ -17,3 +17,4 @@ import Renyi.AffineDescent
 import Renyi.DerivativeDescent
 import Renyi.QuadraticDifferential
 import Renyi.SlowVariation
+import Renyi.OuterFactorBound

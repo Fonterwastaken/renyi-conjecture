@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R97
+# Rényi periodic composition research — R98
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Some analytic foundations are kernel-verified; global classification arguments are not fully formalized or independently reviewed. No external submission.
 
@@ -27,7 +27,9 @@
 - [R87–R90](research/R87-R90.md): algebraic derivative quotient and logarithmic residue; class B tract growth and periodic-outer classification.
 - [R91–R93](research/R91-R93.md): elimination of the logarithmic residue, periodic derivative quotient rigidity, and the exact differential reformulation of AS.
 - [R94–R97](research/R94-R97.md): finite-dimensional logarithmic derivative orbit classification and quantitative slow-variation formalization.
+- [R98](research/R98.md): local outer-factor bounds via quantitative open mapping (F3 bridge).
 - [Review checkpoint R97](research/REVIEW-R97.md): exact release gate and dependency status.
+- `Renyi/OuterFactorBound.lean`: candidate local outer-factor bound, CI pending.
 - `Renyi/SlowVariation.lean`: candidate F5 implication with explicit normalized-factor bounds, CI pending.
 - `Renyi/QuadraticDifferential.lean`: direct differential-to-algebraic shift criterion (verified in run 32).
 - `Renyi/DerivativeDescent.lean`: integration of scalar derivative step and classification (verified in run 30).
