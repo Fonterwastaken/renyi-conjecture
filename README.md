@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R114
+# Rényi periodic composition research — R115
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Some analytic foundations are kernel-verified; global classification arguments are not fully formalized or independently reviewed. No external submission.
 
@@ -27,6 +27,8 @@
 - [R87–R90](research/R87-R90.md): algebraic derivative quotient and logarithmic residue; class B tract growth and periodic-outer classification.
 - [R91–R93](research/R91-R93.md): elimination of the logarithmic residue, periodic derivative quotient rigidity, and the exact differential reformulation of AS.
 - [R94–R97](research/R94-R97.md): finite-dimensional logarithmic derivative orbit classification and quantitative slow-variation formalization.
+- [R115](research/R115.md): full candidate classification for a polynomial plus a polynomial times one exponential, via exact logarithmic collision sequences.
+- [P0–P3 release gate R115](research/REVIEW-R115.md): general proof still blocked at P0.
 - [R113–R114](research/R113-R114.md): first-passage growth envelope, removing power-scale limit assumptions.
 - [P0–P3 release gate R114](research/REVIEW-R114.md): general proof still blocked at P0.
 - `Renyi/CrossingOmission.lean`: candidate discrete crossing and two-value omission lemmas.
@@ -78,3 +80,5 @@ Primary reference: https://www.math.purdue.edu/~eremenko/dvi/periodic.pdf
 Verified run 42: https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49885635475 — all 85 existing declarations passed. [Run 45](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49891114096) passed 90 declarations, including CollisionPower and ShiftFiberOmission. RegularOmission awaits CI.
 
 [Run 46](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49892889089) passed 94 distinct declarations, including RegularOmission. CrossingOmission requires CI.
+
+Run 47 failed at one redundant inequality conversion in CrossingOmission; fixed at d632cd4ed1061aec9a12596e62b118c722e6f4b9. Latest successful full audit before repair: run 46, 94 declarations. R115 is a human proof, not a new Lean certificate.
