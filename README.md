@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R80
+# Rényi periodic composition research — R82
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Some analytic foundations are kernel-verified; global classification arguments are not fully formalized or independently reviewed. No external submission.
 
@@ -22,7 +22,9 @@
 - [R68–R70](research/R68-R70.md): general algebraic polynomial parts with a single Fourier mode; periodic-left-factor rigidity at finite lower order; finite-preimage extension.
 - [R71–R75](research/R71-R75.md): verified full escape, exact limit-fiber transfer via open mapping, direct quadratic-orbit symmetry and finite-fiber corollary.
 - [R76–R80](research/R76-R80.md): finite monodromy test for global factor inclusion, recurrence criterion and affine limits with bounded inverse singular values.
-- [Review checkpoint R80](research/REVIEW-R80.md): exact release gate and dependency status.
+- [R81–R82](research/R81-R82.md): conditional affine-descent classification using verified orbit escape.
+- [Review checkpoint R82](research/REVIEW-R82.md): exact release gate and dependency status.
+- `Renyi/AffineDescent.lean`: candidate affine descent classification and outer-period transfer (CI pending).
 - `Renyi/LimitSymmetry.lean`: candidate global affine symmetry and period transfer from normalized shifts (CI pending).
 - `Renyi/ExactLimitTransfer.lean`: exact limit transfer and composite nonconstancy, verified in run 26.
 - `Renyi/Escape.lean`: regular-orbit compact avoidance (verified in run 21).
