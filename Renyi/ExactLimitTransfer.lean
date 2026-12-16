@@ -86,7 +86,7 @@ theorem exact_limit_fiber_transfer (F H : ℂ → ℂ) (A : ℕ → ℂ → ℂ)
     have hvw := hHu v hv' he
     have hd := mem_sphere.mp hv
     rw [hvw, dist_self] at hd
-    exact hr.ne hd.symm
+    exact hr.ne hd
   obtain ⟨v₀,hv₀,hmin⟩ := (isCompact_sphere w r).exists_isMinOn
     (NormedSpace.sphere_nonempty.mpr hr.le)
     ((hH.continuous.dist continuous_const).continuousOn :
