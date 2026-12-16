@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R106
+# Rényi periodic composition research — R109
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Some analytic foundations are kernel-verified; global classification arguments are not fully formalized or independently reviewed. No external submission.
 
@@ -27,6 +27,9 @@
 - [R87–R90](research/R87-R90.md): algebraic derivative quotient and logarithmic residue; class B tract growth and periodic-outer classification.
 - [R91–R93](research/R91-R93.md): elimination of the logarithmic residue, periodic derivative quotient rigidity, and the exact differential reformulation of AS.
 - [R94–R97](research/R94-R97.md): finite-dimensional logarithmic derivative orbit classification and quantitative slow-variation formalization.
+- [R107–R109](research/R107-R109.md): obstruction to the derivative mismatch strategy and full candidate classification of polynomial first differences via two omitted values.
+- [Review checkpoint R109](research/REVIEW-R109.md): proof and release gate.
+- `Renyi/ShiftFiberOmission.lean`: candidate exact small-increment and omission implications, CI pending.
 - [R105–R106](research/R105-R106.md): derivative-power collision obstruction and exclusion of the explicit growth countermodel for all complex periods.
 - [Review checkpoint R106](research/REVIEW-R106.md): release gate.
 - `Renyi/CollisionPower.lean`: candidate analytic collision-power identity, CI pending.
