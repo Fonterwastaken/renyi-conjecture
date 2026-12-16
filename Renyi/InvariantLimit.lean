@@ -14,7 +14,7 @@ theorem invariant_linear_family_limit_injective
     (hf : Differentiable ℂ f) (hnf : Nonconstant f)
     (hD : Differentiable ℂ D) (hnD : Nonconstant D)
     (hc : ∀ n, c n ≠ 0)
-    (hc∞ : ∀ R : ℝ, ∀ᶠ n : ℕ in atTop, R < ‖c n‖)
+    (hc_escape : ∀ R : ℝ, ∀ᶠ n : ℕ in atTop, R < ‖c n‖)
     (h : ∀ n z, f (z + c n * D z) = f z) :
     Function.Injective D := by
   let A : ℕ → ℂ → ℂ := fun n z => (z + c n * D z) / c n
@@ -34,7 +34,7 @@ theorem invariant_linear_family_limit_injective
     intro K hK ε hε
     by_cases hne : K.Nonempty
     · obtain ⟨v,hv,hmax⟩ := hK.exists_isMaxOn hne continuous_norm.continuousOn
-      filter_upwards [hc∞ (‖v‖ / ε)] with n hn
+      filter_upwards [hc_escape (‖v‖ / ε)] with n hn
       intro z hz
       have hce : 0 < ‖c n‖ := norm_pos_iff.mpr (hc n)
       have he : A n z - D z = z / c n := by
