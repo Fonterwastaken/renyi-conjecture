@@ -27,3 +27,4 @@ import Renyi.ShiftFiberOmission
 import Renyi.RegularOmission
 import Renyi.CrossingOmission
 import Renyi.TraceCollision
+import Renyi.QuadraticOrbit

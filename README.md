@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R116
+# Rényi periodic composition research — R117
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Some analytic foundations are kernel-verified; global classification arguments are not fully formalized or independently reviewed. No external submission.
 
@@ -27,6 +27,9 @@
 - [R87–R90](research/R87-R90.md): algebraic derivative quotient and logarithmic residue; class B tract growth and periodic-outer classification.
 - [R91–R93](research/R91-R93.md): elimination of the logarithmic residue, periodic derivative quotient rigidity, and the exact differential reformulation of AS.
 - [R94–R97](research/R94-R97.md): finite-dimensional logarithmic derivative orbit classification and quantitative slow-variation formalization.
+- [R117](research/R117.md): classification for zero third shift difference and root-of-unity shift blocks of size at most three.
+- [P0–P3 release gate R117](research/REVIEW-R117.md): general proof still blocked at P0.
+- `Renyi/QuadraticOrbit.lean`: candidate exact quadratic orbit and fiber descent.
 - [R116](research/R116.md): candidate classification of a polynomial plus a Laurent polynomial in one exponential, via branch traces at infinity.
 - [P0–P3 release gate R116](research/REVIEW-R116.md): general proof still blocked at P0.
 - `Renyi/TraceCollision.lean`: candidate coefficient and phase contradiction lemmas.
@@ -87,3 +90,5 @@ Verified run 42: https://github.com/Fonterwastaken/renyi-conjecture/actions/runs
 Run 47 failed at one redundant inequality conversion in CrossingOmission; fixed at d632cd4ed1061aec9a12596e62b118c722e6f4b9. Latest successful full audit before repair: run 46, 94 declarations. R115 is a human proof, not a new Lean certificate.
 
 [Run 49](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49906097894) passed all 97 distinct declarations. TraceCollision requires its own CI.
+
+[Run 50](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49914220953) passed all 99 distinct declarations. QuadraticOrbit requires its own CI.
