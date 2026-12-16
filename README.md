@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R109
+# Rényi periodic composition research — R112
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Some analytic foundations are kernel-verified; global classification arguments are not fully formalized or independently reviewed. No external submission.
 
@@ -27,12 +27,15 @@
 - [R87–R90](research/R87-R90.md): algebraic derivative quotient and logarithmic residue; class B tract growth and periodic-outer classification.
 - [R91–R93](research/R91-R93.md): elimination of the logarithmic residue, periodic derivative quotient rigidity, and the exact differential reformulation of AS.
 - [R94–R97](research/R94-R97.md): finite-dimensional logarithmic derivative orbit classification and quantitative slow-variation formalization.
+- [R110–R112](research/R110-R112.md): zero-set-free regular fiber omission and a transcendental-difference growth comparison.
+- [Review checkpoint R112](research/REVIEW-R112.md): release gate.
+- `Renyi/RegularOmission.lean`: candidate regular orbit omission and separation, CI pending.
 - [R107–R109](research/R107-R109.md): obstruction to the derivative mismatch strategy and full candidate classification of polynomial first differences via two omitted values.
 - [Review checkpoint R109](research/REVIEW-R109.md): proof and release gate.
-- `Renyi/ShiftFiberOmission.lean`: candidate exact small-increment and omission implications, CI pending.
+- `Renyi/ShiftFiberOmission.lean`: exact small-increment and omission implications (verified in run 45).
 - [R105–R106](research/R105-R106.md): derivative-power collision obstruction and exclusion of the explicit growth countermodel for all complex periods.
 - [Review checkpoint R106](research/REVIEW-R106.md): release gate.
-- `Renyi/CollisionPower.lean`: candidate analytic collision-power identity, CI pending.
+- `Renyi/CollisionPower.lean`: analytic collision-power identity (verified in run 45).
 - [R103–R104](research/R103-R104.md): finite splitting criterion and explicit countermodel to a growth-only derivation of algebraic shifts.
 - [Review checkpoint R104](research/REVIEW-R104.md): latest release gate.
 - [R102](research/R102.md): global outer-factor bounds via maximum modulus and an explicit omitted-value hypothesis.
@@ -69,4 +72,4 @@
 
 Primary reference: https://www.math.purdue.edu/~eremenko/dvi/periodic.pdf
 
-Verified run 42: https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49885635475 — all 85 existing declarations passed. CollisionPower awaits CI.
+Verified run 42: https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49885635475 — all 85 existing declarations passed. [Run 45](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49891114096) passed 90 declarations, including CollisionPower and ShiftFiberOmission. RegularOmission awaits CI.
