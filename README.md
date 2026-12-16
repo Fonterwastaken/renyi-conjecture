@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R49
+# Rényi periodic composition research — R53
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Lean verifies elementary implications only if CI succeeds; analytic notes are not kernel-verified or independently reviewed. No external submission.
 
@@ -14,6 +14,8 @@
 - [R38–R41](research/R38-R41.md): bounded-degree ramification strata, indecomposable inner factors, globalization of reversing correspondences and a real-tail application.
 - [R42–R45](research/R42-R45.md): recurring degree spectra, finite-order and finite-dimensional sparse-fiber results, and MacLane–Vinberg real rigidity.
 - [R46–R49](research/R46-R49.md): cylinder growth threshold, finite-fiber rigidity, degree-stratum transfer and an analytic collision formalization.
+- [R50–R53](research/R50-R53.md): sparse shift differences, symmetry-free limits and identification of a full shift limit.
+- `Renyi/LimitRigidity.lean`: chain-rule and affine-symmetry implications (new CI pending).
 - [Review checkpoint](research/REVIEW-R49.md): exact open gaps, falsification targets and release gate; not a full proof.
 - `Renyi/Spectrum.lean`: two elementary arithmetic lemmas with explicit tail-stability hypotheses (verified in run 15).
 - `Renyi/AnalyticCollision.lean`: actual inverse/identity-theorem arguments for regular collisions (new CI pending).
