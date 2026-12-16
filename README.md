@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R67
+# Rényi periodic composition research — R70
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Lean verifies elementary implications only if CI succeeds; analytic notes are not kernel-verified or independently reviewed. No external submission.
 
@@ -19,7 +19,8 @@
 - [R54–R58](research/R54-R58.md): one sparse difference, growth transfer, high-degree ramification obstruction, dual tail rigidity and the algebraic-shift endpoint.
 - [R59–R62](research/R59-R62.md): automatic normalization type, quantitative ramification amplification and a regular-orbit escape formalization attempt.
 - [R63–R67](research/R63-R67.md): algebraic-number span obstruction, rotational-polynomial plus finite Fourier exclusion, exact quadratic equation and compact-uniform escape.
-- [Review checkpoint R67](research/REVIEW-R67.md): exact release gate and dependency status.
+- [R68–R70](research/R68-R70.md): general algebraic polynomial parts with a single Fourier mode; periodic-left-factor rigidity at finite lower order; finite-preimage extension.
+- [Review checkpoint R70](research/REVIEW-R70.md): exact release gate and dependency status.
 - `Renyi/Escape.lean`: regular-orbit compact avoidance (verified in run 21).
 - `Renyi/UniformEscape.lean`: full compact-uniform escape candidate; new CI pending.
 - `Renyi/AlgebraicShift.lean`: exact quadratic shift identities; new CI pending.
