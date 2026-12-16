@@ -4,21 +4,34 @@ permissions:
   contents: read
 jobs:
   diagnostics:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/check_proofs.py
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - name: Reject proof placeholders
-        run: python3 scripts/check_proofs.py
-      - uses: leanprover/lean-action@v1
-      - name: Print theorem axioms
+      - name: Install pinned Lean
         run: |
-          lake env lean Renyi/Basic.lean
-          lake env lean Renyi/Descent.lean
-          lake env lean Renyi/Orbit.lean
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Generate dependency manifest
+        run: |
+          lean --version
+          lake update
+      - name: Fetch Mathlib cache
+        run: lake exe cache get
+      - name: Compile
+        run: lake build
+      - name: Audit theorem axioms
+        run: |
+          python3 scripts/check_proofs.py
+          for file in Renyi/*.lean; do lake env lean "$file"; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dependency-manifest
+          path: lake-manifest.json
+          if-no-files-found: warn
