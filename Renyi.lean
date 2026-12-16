@@ -5,3 +5,4 @@ import Renyi.Tail
 import Renyi.Ramification
 import Renyi.Reverse
 import Renyi.Spectrum
+import Renyi.AnalyticCollision

@@ -1,4 +1,4 @@
-# Rényi periodic composition research — R45
+# Rényi periodic composition research — R49
 
 **OPEN.** Research, not a proof of the conjecture. The target proposition is defined, not asserted. Lean verifies elementary implications only if CI succeeds; analytic notes are not kernel-verified or independently reviewed. No external submission.
 
@@ -13,12 +13,14 @@
 - [R37](research/R37.md): polynomial-bridge theorem and closure under arbitrary composition of classified outer functions; mixed-fiber adversarial example.
 - [R38–R41](research/R38-R41.md): bounded-degree ramification strata, indecomposable inner factors, globalization of reversing correspondences and a real-tail application.
 - [R42–R45](research/R42-R45.md): recurring degree spectra, finite-order and finite-dimensional sparse-fiber results, and MacLane–Vinberg real rigidity.
-- [Review checkpoint](research/REVIEW-R45.md): exact open gaps, falsification targets and release gate; not a full proof.
-- `Renyi/Spectrum.lean`: two elementary arithmetic lemmas with explicit tail-stability hypotheses (CI pending).
+- [R46–R49](research/R46-R49.md): cylinder growth threshold, finite-fiber rigidity, degree-stratum transfer and an analytic collision formalization.
+- [Review checkpoint](research/REVIEW-R49.md): exact open gaps, falsification targets and release gate; not a full proof.
+- `Renyi/Spectrum.lean`: two elementary arithmetic lemmas with explicit tail-stability hypotheses (verified in run 15).
+- `Renyi/AnalyticCollision.lean`: actual inverse/identity-theorem arguments for regular collisions (new CI pending).
 - `Renyi/Reverse.lean`: five elementary bounded-degree, coprimality and reflection implications (verified in run 14).
 - `Renyi/Ramification.lean`: elementary divisibility and scalar-period lemmas; no analytic proof asserted.
 - `Renyi/Tail.lean`: abstract tail-membership and descent implications; analytic dependencies are not formalized.
 - `Renyi/Basic.lean`, `Renyi/Descent.lean`, `Renyi/Orbit.lean`: elementary lemmas and target definition.
-- CI: Lean/Mathlib v4.19.0. [Run 5](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49739803936) compiled all 15 earlier elementary theorems and passed their axiom audit after the Lake manifest bootstrap fix. [Run 6](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49741563610) also compiled the tail module and passed the axiom audit. [Run 12](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49746103193) successfully compiled all existing elementary modules including Ramification and audited their dependencies. [Run 14](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49748591663) passed for all 29 existing elementary theorems, including Reverse. R27–R45 remain human-readable analytic arguments, not kernel-certified.
+- CI: Lean/Mathlib v4.19.0. [Run 5](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49739803936) compiled all 15 earlier elementary theorems and passed their axiom audit after the Lake manifest bootstrap fix. [Run 6](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49741563610) also compiled the tail module and passed the axiom audit. [Run 12](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49746103193) successfully compiled all existing elementary modules including Ramification and audited their dependencies. [Run 14](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49748591663) passed for all 29 existing elementary theorems, including Reverse. [Run 15](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49751535579) passed for all 31 earlier theorems, including Spectrum. The remaining analytic results are not kernel-certified. R49 introduces a first analytic module; its CI is pending.
 
 Primary reference: https://www.math.purdue.edu/~eremenko/dvi/periodic.pdf
