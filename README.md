@@ -12,6 +12,7 @@
 - [R33–R36](research/R33-R36.md): critical fibers modulo a period, shrinking transverse scale, ramification divisibility, and a full classification for eventually uniform infinite critical fibers.
 - [R37](research/R37.md): polynomial-bridge theorem and closure under arbitrary composition of classified outer functions; mixed-fiber adversarial example.
 - [R38–R41](research/R38-R41.md): bounded-degree ramification strata, indecomposable inner factors, globalization of reversing correspondences and a real-tail application.
+- `Renyi/Reverse.lean`: five elementary bounded-degree, coprimality and reflection implications (CI pending for the new module).
 - `Renyi/Ramification.lean`: elementary divisibility and scalar-period lemmas; no analytic proof asserted.
 - `Renyi/Tail.lean`: abstract tail-membership and descent implications; analytic dependencies are not formalized.
 - `Renyi/Basic.lean`, `Renyi/Descent.lean`, `Renyi/Orbit.lean`: elementary lemmas and target definition.
