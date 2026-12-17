@@ -47,9 +47,13 @@ theorem constant_second_difference_fiber_descent
       ((n+1:ℕ):ℂ)*A n z + c*((n+1:ℕ):ℂ)*(((n+1:ℕ):ℂ)-1)/2 := by
     intro n z
     rw [constant_second_difference_orbit g D T c z hstep htrans (n+1)]
-    dsimp [A]
-    field_simp [hcast n]
-    <;> ring
+    dsimp only [A]
+    have hmul : ((n+1:ℕ):ℂ) * (g z / ((n+1:ℕ):ℂ)) = g z := by
+      calc
+        _ = (g z / ((n+1:ℕ):ℂ)) * ((n+1:ℕ):ℂ) := mul_comm _ _
+        _ = g z := div_mul_cancel₀ _ (hcast n)
+    rw [mul_add, hmul]
+    ring
   have hfib : ∀ n z w, A n z = A n w → (f ∘ g) z = (f ∘ g) w := by
     intro n z w he
     have hh : g (z+((n+1:ℕ):ℂ)*T) = g (w+((n+1:ℕ):ℂ)*T) := by
@@ -68,7 +72,7 @@ theorem constant_second_difference_fiber_descent
         ring
       rw [dist_eq_norm,hh,norm_div]
       have hnorm : ‖((n+1:ℕ):ℂ)‖ = (n:ℝ)+1 := by
-        simp
+        simpa only [Nat.cast_add, Nat.cast_one] using (Complex.norm_natCast (n+1))
       rw [hnorm]
       have hpos : 0 < (n:ℝ)+1 := by positivity
       apply (div_lt_iff₀ hpos).2
