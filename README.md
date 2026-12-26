@@ -92,3 +92,7 @@ Run 47 failed at one redundant inequality conversion in CrossingOmission; fixed 
 [Run 49](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49906097894) passed all 97 distinct declarations. TraceCollision requires its own CI.
 
 [Run 50](https://github.com/Fonterwastaken/renyi-conjecture/actions/runs/49914220953) passed all 99 distinct declarations. QuadraticOrbit requires its own CI.
+
+## Licensing
+
+Original project software and verification code: [Apache-2.0](LICENSE). Original project-authored research text, diagrams, and documentation for which the project controls rights: [CC BY 4.0](CONTENT-LICENSE.md). Third-party works and imported material retain their own licenses and attribution; see [NOTICE](NOTICE). Licensing is not independent validation or a publication-status change.
